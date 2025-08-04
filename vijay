@@ -1,0 +1,4 @@
+void main()
+var first name="vijay"
+var second name="jai"
+print("full name is $firstname $second name");
